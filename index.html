@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SocialWork Quest</title>
+<meta name="description" content="Educational social work simulation game: cases, ethics, case planning and empathy.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="brand" onclick="go('home')" aria-label="Home">🧭 <b>SocialWork</b> Quest</button>
+  <nav aria-label="Main">
+    <button id="nHome" onclick="go('home')"></button>
+    <button id="nDash" onclick="go('dash')"></button>
+    <span class="lang" role="group" aria-label="Language">
+      <button id="lEn" onclick="setLang('en')">EN</button>
+      <button id="lAz" onclick="setLang('az')">AZ</button>
+    </span>
+  </nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer id="foot"></footer>
+<script src="script.js"></script>
+</body>
+</html>
